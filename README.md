@@ -1,5 +1,5 @@
 # RapidCOUNT
-Updated June 17th 2026
+Updated September 16th 2026
 
 RapidCOUNT is a mobile inventory counting application developed by Rapid POS, built as a feature of RapidGO. It enables retail staff to perform accurate physical inventory cycle counts directly from a Zebra Android handheld device, with real-time validation, audio alerts, and direct integration with CounterPoint.
 
@@ -18,7 +18,7 @@ RapidCOUNT runs on a Zebra Android handheld device and communicates with Counter
 
 ## Minimum System Requirements:
 - Minimum Counterpoint version: **8.5.6.2**  
-- Minimum SQL Server version: **2016**  
+- Minimum SQL Server version: **2017**  
 - Minimum Supported Operating System version: **Windows Server 2016** or **Windows 11 Pro** 
 - Minimum PowerShell version: **5.1**
   
