@@ -1,4 +1,4 @@
-# RapidCOUNT v1.02.05 Release Notes - Coming Soon
+# RapidCOUNT v1.02.05 Release Notes
 
 **Release Date:** September 30, 2026
 
