@@ -74,12 +74,3 @@ On handhelds set to dark mode, the Count screen headings (such as Item #, Descri
 
 After you saved the maximum scan quantity on the handheld, the Settings screen stayed dimmed and the keyboard stayed open. Both clear as soon as you save.
 
-## Known Issues
-
-### Counts entered manually in Counterpoint don't appear on the Variance tab
-
-Counterpoint adds manual counts to the counts downloaded from RapidCOUNT, and the edit list shows the correct total, but the Variance tab doesn't include those manual counts yet. We recommend doing all counting in RapidCOUNT when you can.
-
-### Variance tab search doesn't match item descriptions
-
-You can search the Variance tab by item number or category, but searching by description doesn't return results yet.
