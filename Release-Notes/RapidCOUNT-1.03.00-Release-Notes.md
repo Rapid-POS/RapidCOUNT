@@ -1,6 +1,6 @@
 # RapidCOUNT v1.03.00 Release Notes
 
-**Release Date:** December 8th, 2026
+**Release Date:** December 9th, 2026
 
 _This release adds grid support, section progress tracking and column control to the Physical Inventory Web App, and fixes count accuracy and stability problems across the handheld, web and upload/download apps._
 
