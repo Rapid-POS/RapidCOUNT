@@ -28,7 +28,7 @@ You can now show or hide columns on the Scans page with a new Columns menu, and 
 
 ### Press Enter to log in
 
-You can now press Enter in the password box to log in to the Physical Inventory Web App.
+You can now press Enter, after entering your password in the password box, to log in to the Physical Inventory Web App.
 
 ## Bug Fixes
 
